@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Priyanshu Agnihotri
+#  Priyanshu Agnihotri
 
 ### AI Engineer | AI Architect | Generative AI · LLMOps · MLOps
 
